@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Orbital PLAY</title>
+</head>
+
+<body>
+    <header class="site-header" id="topo">
+        <div class="logo">
+            <a href="#" aria-label="Orbital PLAY - Início">
+                <img src="images/logoorbitalplay.png" alt="Orbital PLAY">
+            </a>
+        </div>
+
+        <button
+            type="button"
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Abrir menu de navegação"
+            aria-expanded="false"
+            aria-controls="navegacaoPrincipal"
+        >
+            <span class="hamburger-line" aria-hidden="true"></span>
+            <span class="hamburger-line" aria-hidden="true"></span>
+            <span class="hamburger-line" aria-hidden="true"></span>
+        </button>
+
+        <nav class="navegacao" id="navegacaoPrincipal" aria-label="Navegação principal">
+            <ul class="menu">
+                <li><a href="#">Início</a></li>
+                <li><a href="#filmes">Filmes</a></li>
+                <li><a href="#series">Séries</a></li>
+                <li><a href="#animes">Animes</a></li>
+                <li><a href="#aovivo">Ao vivo</a></li>
+                <li><a href="#">Mais</a></li>
+                <li><a href="#">Sobre</a></li>
+            </ul>
+            <a href="#assinar" class="btnAssinar" data-modal-trigger="assinar">Assinar plano</a>
+        </nav>
+    </header>
+
+    <div class="menu-backdrop" id="menuBackdrop" aria-hidden="true"></div>
+
+    <main>
+        <!-- Seção de Banners Desktop (preservada) -->
+        <section class="bannerCarrossel bannerCarrosselDesktop" aria-label="Destaques">
+            <div class="carrossel-slides">
+                <div class="slide ativo">
+                    <img src="images/banner_harrypotter.png" alt="Banner Harry Potter">
+                    <div class="overlay"></div>
+                </div>
+
+                <div class="slide">
+                    <img src="images/banner_thechosen.png" alt="Banner The Chosen">
+                    <div class="overlay"></div>
+                </div>
+
+                <div class="slide">
+                    <img src="images/vingadores_pc.jpg" alt="Banner The Chosen">
+                    <div class="overlay"></div>
+                </div>
+
+                <div class="slide">
+                    <img src="images/jujutsu_pc.jpg" alt="Banner The Chosen">
+                    <div class="overlay"></div>
+                </div>
+            </div>
+
+            <!-- Indicadores (gerados automaticamente pelo JS) -->
+            <div class="carrossel-indicadores"></div>
+        </section>
+
+        <!-- Nova Seção Exclusiva de Banners Mobile -->
+        <section class="bannerCarrossel bannerCarrosselMobile" aria-label="Destaques para celular">
+            <div class="carrossel-slides carrossel-slides-mobile">
+                <div class="slide slide-mobile ativo">
+                    <img src="images/harrypotter_mobile.jpg" alt="Banner Harry Potter Mobile">
+                    <div class="overlay overlay-mobile"></div>
+                </div>
+
+                <div class="slide slide-mobile">
+                    <img src="images/thechosen_mobile.jpg" alt="Banner The Chosen Mobile">
+                    <div class="overlay overlay-mobile"></div>
+                </div>
+
+                <div class="slide slide-mobile">
+                    <img src="images/vingadores_mobile.jpg" alt="Banner The Chosen Mobile">
+                    <div class="overlay overlay-mobile"></div>
+                </div>
+
+                <div class="slide slide-mobile">
+                    <img src="images/jujutsu_mobile.jpg" alt="Banner The Chosen Mobile">
+                    <div class="overlay overlay-mobile"></div>
+                </div>
+            </div>
+
+            <!-- Indicadores (gerados automaticamente pelo JS) -->
+            <div class="carrossel-indicadores"></div>
+        </section>
+
+        <section class="heroText" aria-label="Apresentação">
+            <div class="textHero">
+                <h1>Todo entretenimento em<span> uma só órbita</span></h1>
+                <p>Filmes, séries, canais ao vivo, infantil e esportes reunidos em um só lugar por R$ 34,99 por mês, pagos apenas via Pix, sem renovação automática.</p>
+            </div>
+        </section>
+
+        <section class="categorias" aria-label="Categorias de conteúdo">
+            <div class="cards-container">
+                <!-- Card 1: Filmes -->
+                <article class="card-categoria" id="filmes">
+                    <img class="card-imagem" src="images/filmes.webp" alt="Filmes">
+                    <div class="card-conteudo">
+                        <h3>Filmes</h3>
+                        <p>Dos clássicos inesquecíveis aos grandes lançamentos do cinema, em alta definição e sem travamentos.</p>
+                    </div>
+                </article>
+
+                <!-- Card 2: Séries -->
+                <article class="card-categoria" id="series">
+                    <img class="card-imagem" src="images/series.webp" alt="Séries">
+                    <div class="card-conteudo">
+                        <h3>Séries</h3>
+                        <p>Maratone temporadas completas, dramas, ficção científica e as produções mais comentadas do momento.</p>
+                    </div>
+                </article>
+
+                <!-- Card 3: Programação ao vivo -->
+                <article class="card-categoria" id="aovivo">
+                    <img class="card-imagem" src="images/tv-ao-vivo.webp" alt="TV ao vivo">
+                    <div class="card-conteudo">
+                        <h3>Programação ao vivo</h3>
+                        <p>Canais de esportes, notícias, variedades e conteúdo infantil transmitidos 24 horas por dia em tempo real.</p>
+                    </div>
+                </article>
+
+                <article class="card-categoria" id="animes">
+                    <img class="card-imagem" src="images/anime.webp" alt="TV ao vivo">
+                    <div class="card-conteudo">
+                        <h3>Animes</h3>
+                        <p>Os animes mais assistidos do momento, dos clássicos que marcaram gerações aos lançamentos da temporada, dublados e legendados em alta definição.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="como-funciona" id="como-funciona" aria-label="Como funciona a assinatura">
+            <div class="como-funciona-header">
+                <h2>Como <span>funciona?</span></h2>
+                <p>Em apenas três passos simples você garante seu acesso completo à Orbital PLAY.</p>
+            </div>
+        
+            <div class="passos-container">
+                <!-- Passo 1 -->
+                <article class="card-passo">
+                    <div class="passo-topo">
+                        <span class="passo-numero">01</span>
+                        <div class="passo-icone" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14 2 14 8 20 8"></polyline>
+                                <line x1="16" y1="13" x2="8" y2="13"></line>
+                                <line x1="16" y1="17" x2="8" y2="17"></line>
+                                <polyline points="10 9 9 9 8 9"></polyline>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3>Preencha o formulário</h3>
+                    <p>Clique em <strong>Assinar agora</strong> e informe seu nome completo, e-mail, WhatsApp com DDD e o modelo da sua TV.</p>
+                </article>
+        
+                <!-- Passo 2 -->
+                <article class="card-passo">
+                    <div class="passo-topo">
+                        <span class="passo-numero">02</span>
+                        <div class="passo-icone" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="22" y1="2" x2="11" y2="13"></line>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3>Envie os dados</h3>
+                    <p>Confira se todas as informações estão corretas e envie o formulário para prosseguir com a criação do seu acesso.</p>
+                </article>
+        
+                <!-- Passo 3 -->
+                <article class="card-passo card-passo-pix">
+                    <div class="passo-topo">
+                        <span class="passo-numero">03</span>
+                        <div class="passo-icone icone-pix-card" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+                                <path d="M16 12h.01"></path>
+                                <path d="M2 10h20"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3>Pagamento e comprovante Pix</h3>
+                    <p>Realize o pagamento de <strong>R$ 34,99</strong> via Pix e envie o comprovante para liberarmos seu acesso sem renovação automática.</p>
+                </article>
+            </div>
+        </section>
+
+        <div class="textValor">
+            <h1>VÁRIAS PLATAFORMAS, <span>UM SÓ VALOR!</span></h1>
+        </div>
+
+        <section class="assinatura" id="assinar" aria-label="Plano de assinatura">
+            <div class="card-assinatura">
+                <div class="assinatura-topo">
+                    <h2>Assinatura Completa</h2>
+                    <p>Todo o catálogo de filmes, séries, canais ao vivo, infantil e esportes em um só lugar.</p>
+                </div>
+
+                <div class="assinatura-preco">
+                    <span class="moeda">R$</span>
+                    <span class="valor">34,99</span>
+                    <span class="periodo">/mês</span>
+                </div>
+
+                <div class="aviso-pix">
+                    <span class="icone-pix">❖</span>
+                    <span>Pagamento <strong>apenas via Pix</strong> • Sem renovação automática</span>
+                </div>
+
+                <ul class="beneficios-assinatura">
+                    <li>✔ Filmes e lançamentos em alta definição</li>
+                    <li>✔ Séries completas para maratonar</li>
+                    <li>✔ Programação ao vivo 24h, esportes e infantil</li>
+                    <li>✔ Liberdade total: pague só quando quiser usar</li>
+                </ul>
+
+                <button type="button" class="btnAssinarGrande" data-modal-trigger="assinar">Assinar agora</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape" aria-label="Rodapé do site">
+        <div class="rodape-container">
+            <div class="rodape-sobre">
+                <div class="logo">
+                    <img src="images/logoorbitalplay.png" alt="Orbital PLAY">
+                </div>
+                <p>
+                    Todo entretenimento em uma só órbita: filmes, séries, canais ao vivo,
+                    infantil e esportes reunidos em um só lugar por R$ 34,99/mês, pagos
+                    apenas via Pix e sem renovação automática.
+                </p>
+            </div>
+
+            <div class="rodape-colunas">
+                <div class="rodape-coluna">
+                    <h4>Navegação</h4>
+                    <ul>
+                        <li><a href="#">Início</a></li>
+                        <li><a href="#">Filmes</a></li>
+                        <li><a href="#">Séries</a></li>
+                        <li><a href="#">Ao vivo</a></li>
+                        <li><a href="#">Mais</a></li>
+                        <li><a href="#">Sobre</a></li>
+                    </ul>
+                </div>
+
+                <div class="rodape-coluna">
+                    <h4>Assinatura</h4>
+                    <ul>
+                        <li><a href="#assinar" data-modal-trigger="assinar">Plano Mensal — R$ 34,99</a></li>
+                        <li><span>Pagamento apenas via Pix</span></li>
+                        <li><span>Sem renovação automática</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="rodape-base">
+            <p>&copy; 2026 Orbital PLAY. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Modal de Cadastro / Acesso -->
+    <div
+        class="modal-cadastro-backdrop"
+        id="modalCadastroBackdrop"
+        aria-hidden="true"
+    >
+        <div
+            class="modal-cadastro"
+            id="modalCadastro"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="modalCadastroTitulo"
+            aria-describedby="modalCadastroDescricao"
+            tabindex="-1"
+        >
+            <button
+                type="button"
+                class="modal-fechar"
+                id="fecharModalCadastro"
+                aria-label="Fechar formulário de cadastro"
+            >
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+
+            <div class="modal-header">
+                <span class="modal-tag" id="modalCadastroTag">PLANO MENSAL • R$ 34,99/MÊS</span>
+                <h2 id="modalCadastroTitulo">Complete seu cadastro</h2>
+                <p id="modalCadastroDescricao">
+                    Preencha seus dados para liberar o acesso à Orbital PLAY. Pagamento apenas via Pix, sem renovação automática.
+                </p>
+            </div>
+
+            <form class="modal-form" id="formCadastroOrbital" novalidate>
+                <div class="campo-grupo">
+                    <label for="nomeCompleto" class="campo-label">Nome completo</label>
+                    <div class="campo-wrapper">
+                        <span class="campo-icone" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="12" cy="7" r="4"></circle>
+                            </svg>
+                        </span>
+                        <input
+                            type="text"
+                            id="nomeCompleto"
+                            name="nomeCompleto"
+                            class="campo-input"
+                            placeholder="Digite seu nome completo"
+                            autocomplete="name"
+                            required
+                            aria-describedby="erroNomeCompleto"
+                        >
+                    </div>
+                    <span class="campo-erro" id="erroNomeCompleto" role="alert" aria-live="polite"></span>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="emailUsuario" class="campo-label">E-mail</label>
+                    <div class="campo-wrapper">
+                        <span class="campo-icone" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                            </svg>
+                        </span>
+                        <input
+                            type="email"
+                            id="emailUsuario"
+                            name="emailUsuario"
+                            class="campo-input"
+                            placeholder="seu.email@exemplo.com"
+                            autocomplete="email"
+                            inputmode="email"
+                            required
+                            aria-describedby="erroEmailUsuario"
+                        >
+                    </div>
+                    <span class="campo-erro" id="erroEmailUsuario" role="alert" aria-live="polite"></span>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="whatsappUsuario" class="campo-label">WhatsApp (com DDD)</label>
+                    <div class="campo-wrapper">
+                        <span class="campo-icone" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                        </span>
+                        <input
+                            type="tel"
+                            id="whatsappUsuario"
+                            name="whatsappUsuario"
+                            class="campo-input"
+                            placeholder="(00) 00000-0000"
+                            autocomplete="tel-national"
+                            inputmode="numeric"
+                            maxlength="15"
+                            required
+                            aria-describedby="erroWhatsappUsuario"
+                        >
+                    </div>
+                    <span class="campo-erro" id="erroWhatsappUsuario" role="alert" aria-live="polite"></span>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="modeloTelevisao" class="campo-label">Qual o modelo da sua televisão</label>
+                    <div class="campo-wrapper">
+                        <span class="campo-icone" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                                <line x1="8" y1="21" x2="16" y2="21"></line>
+                                <line x1="12" y1="17" x2="12" y2="21"></line>
+                            </svg>
+                        </span>
+                        <input
+                            type="text"
+                            id="modeloTelevisao"
+                            name="modeloTelevisao"
+                            class="campo-input"
+                            placeholder="Ex.: Smart TV LG, Samsung, Roku, Fire TV..."
+                            required
+                            aria-describedby="erroModeloTelevisao"
+                        >
+                    </div>
+                    <span class="campo-erro" id="erroModeloTelevisao" role="alert" aria-live="polite"></span>
+                </div>
+
+                <button type="submit" class="modal-submit" id="btnConfirmarCadastro">
+                    Enviar dados, e pagamento
+                </button>
+            </form>
+
+            <div class="modal-sucesso" id="modalSucesso" hidden>
+                <div class="sucesso-icone" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                </div>
+                <h3>Cadastro enviado com sucesso</h3>
+                <p id="resumoCadastroSucesso">
+                    Recebemos seus dados. Em instantes você seguirá para a liberação via Pix.
+                </p>
+                <button type="button" class="modal-sucesso-acao" id="btnConcluirSucesso">
+                    Entendido
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
